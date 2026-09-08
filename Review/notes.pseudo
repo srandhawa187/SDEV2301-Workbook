@@ -1,0 +1,17 @@
+1. print Hello SDEV2301 World to the console screen in Python:
+- print("Hello SDEV2301 World")
+- In C# the equivalent is Console.WriteLine("Hello SDEV2301 World");
+
+2. What file extensions should I save the python file as?
+- .py
+- In C# source code files uses .cs file extension.
+
+3. How to execute my Python code?
+- either the play button or execute it in the terminal
+- python Hello.py
+
+4. In Python you use a Python interpreter to manage the program execution. In C# it is the .NET runtime and SDK.
+- In C# we use dotnet command instead of python command
+
+5. Pyhton uses pip to install packages
+The C#/.NET for pip equivalent is NuGet
